@@ -2,6 +2,14 @@
 
 ## [UNRELEASED]
 
+- Language-client messages and protocol traces now appear in a separate "CodeQL Language Client" output channel. Set that channel's log level to Trace to enable protocol tracing. Raw language-server output remains in "CodeQL Language Server".
+- After an extension-managed CodeQL CLI update, the notification now offers to open the CLI release notes instead of the extension log. [#1095](https://github.com/github/vscode-codeql/issues/1095)
+- Remove support for CodeQL CLI versions older than 2.24.3. [#4573](https://github.com/github/vscode-codeql/pull/4573)
+- Add support to the model editor for saving and loading JSON data extensions. [#4576](https://github.com/github/vscode-codeql/pull/4576)
+- Increase the required version of VS Code to 1.101.0. [#4619](https://github.com/github/vscode-codeql/pull/4619)
+- Update the model editor to save new data extension files in JSON format. [#4583](https://github.com/github/vscode-codeql/pull/4583)
+- Fix a bug where the results view showed "This query returned no results" for a nullary predicate that has a result. [#1743](https://github.com/github/vscode-codeql/issues/1743)
+
 ## 1.17.8 - 17 July 2026
 
 - Fix a bug where installing or updating the CodeQL CLI could hang indefinitely while extracting the downloaded archive. Extraction now reports an error if a file cannot be written, and aborts with a clear message if no progress is made within the download timeout (for example due to slow or networked storage, or security software). [#4455](https://github.com/github/vscode-codeql/pull/4455)
